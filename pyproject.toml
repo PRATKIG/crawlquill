@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "crawlquill"
+version = "0.1.0"
+description = "HTML to Markdown converter for LLMs and RAG: turn any web page into clean Markdown without menus, ads or scripts, and see the tokens saved. Free Python library and CLI, no dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["markdown", "html-to-markdown", "web-scraping", "llm", "rag", "llmo", "html2markdown", "python", "cli"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/crawlquill"
+
+[project.scripts]
+crawlquill = "crawlquill.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
